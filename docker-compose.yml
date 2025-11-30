@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  react-app:
+    build:
+      context: .
+    ports:
+      - "4201:4201"
+    environment:
+      - PORT=4201
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm start
+
