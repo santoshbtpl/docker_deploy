@@ -1,15 +1,11 @@
 version: "3.9"
 
 services:
-  react-app:
-    build:
-      context: .
+  react_app:
+    build: .
     ports:
-      - "4201:4201"
-    environment:
-      - PORT=4201
-    volumes:
-      - .:/app
-      - /app/node_modules
-    command: npm start
+      - "4201:3000"
+    container_name: react_app
+    stdin_open: true
+    tty: true
 
