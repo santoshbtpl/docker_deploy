@@ -4,7 +4,7 @@ services:
   react_app:
     build: .
     ports:
-      - "4201:3000"
+      - "4201:4201"
     container_name: react_app
     stdin_open: true
     tty: true
