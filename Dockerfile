@@ -15,10 +15,10 @@ COPY src ./src
 COPY README.md ./
 
 # Set environment variable
-ENV PORT=4201
+ENV PORT=3000
 
 # Expose the port
-EXPOSE 4201
+EXPOSE 3000
 
 # Start react app
 CMD ["npm", "start"]
